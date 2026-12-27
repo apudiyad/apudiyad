@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=apudiyad&label=Profile%20views&color=0e75b6&style=flat" alt="apudiyad" />
 </p>
 
-- 🔭 **Currently Building:** An AI-integrated personal assistant (Jarvis-inspired) using Java and LLMs.
+- 🔭 **Currently Building:** An AI-integrated personal assistant (Jarvis-inspired) using Python and LLMs.
 - 🌱 **Core Stack:** Deep-diving into **Spring Boot Microservices**, **React**, and **Cloud Infrastructure (AWS)**.
 - ⚡ **Learning Path:** Scaling my knowledge in **Docker, Kubernetes, Jenkins, and ArgoCD** for end-to-end DevOps.
 - 🎓 **Education:** MS in Computer Science from George Mason University.
