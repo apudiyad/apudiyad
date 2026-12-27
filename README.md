@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anjali Pudiyadatha</h1>
-<h3 align="center">Software Engineer specializing in Java Backend Development & AI Systems</h3>
+<h3 align="center">Software Engineer specializing in Python Development & AI Systems</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=apudiyad&label=Profile%20views&color=0e75b6&style=flat" alt="apudiyad" />
